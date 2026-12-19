@@ -1,0 +1,6 @@
+id=infinix_x668c_gsi_remove_30hz_limit
+name=Infinix Hot 12 Pro (x668c) GSI Remove 30Hz Camera Limit
+version=v1.0
+versionCode=280001
+author=xfcruger
+description=Remove 30Hz limit in camera on Infinix Hot 12 Pro (x668c)for GSI (Open Camera recommended). For Magisk 26.4+.
