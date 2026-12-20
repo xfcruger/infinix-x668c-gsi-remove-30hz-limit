@@ -41,3 +41,7 @@ Expected output for both:
 ```text
 9999
 ```
+
+## License
+
+Distributed under the [MIT License](LICENSE). See `LICENSE` for more information.
